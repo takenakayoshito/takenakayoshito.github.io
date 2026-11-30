@@ -1,3 +1,22 @@
+2026.12.4
+東京ミッドタウン日本橋
+https://www.mitsuifudosan.co.jp/corporate/news/2026/1008_01/
+
+2026.12.3
+またいつか読む
+[認知バイアス（154）](https://note.com/tabiy/n/nd42425f7b593)
+
+2026.12.2
+KPT法
+https://welog.jp/blogs/knowledge/what-is-the-kpt-method/
+
+2026.12.1
+AIエージェントが使用するSNS
+ [Moltbookモルトブック](https://forbesjapan.com/articles/detail/90946)
+
+
+2026.11.30
+[The Barak Building](https://arm.studio/projects/barak-building)
 
 2026.11.27
 かっこいい、これ
@@ -74,6 +93,7 @@ NAMAIKI LOUNGE -NAKAMEGURO-
 2026.11.2
 メモし忘れ：[無言の父たち](https://youtu.be/tOyj-bQcAjg?si=FQp3DKwhyrz6cTS3)
 
+
 2026.10.30
 [サルプレップ](https://www.kegg.jp/medicus-bin/japic_med?japic_code=00069235)、美味いとはいえないね💦 
 
@@ -149,6 +169,7 @@ https://yoyu-shakushaku.com/honsei-honsyou/
 UVプリントのクラファン
 [xTool O1 Omni Printer](https://jp.xtool.com/pages/xtool-o1-omni-printer-the-world-s-first-4-in-1-omni-printer)
 
+
 2026.09.30
 ずっと見ていられる｜深海水槽
 https://www.nmri.go.jp/study/faci/facilities.html#fa06
@@ -223,6 +244,7 @@ https://guga.or.jp/outline/
 2026.09.01
 YURAKUCHO PARK（2027年開業予定）
 https://www.marunouchi-portal.com/yurakucho-park
+
 
 2026.08.31
 見たいなぁ [スケスケ展2](https://sukesuketen.jp/)
@@ -300,6 +322,7 @@ https://www.shinjuku-nishiguchi-project.jp/
 2026.08.03
 画像自体のウォーターマークやタグが剥がれてたら判別不能（グレー）なのかな
 https://openai.com/ja-JP/research/verify/
+
 
 2026.07.31
 試供品があるのでマイバック持参で、と謳っている
